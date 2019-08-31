@@ -1,3 +1,4 @@
+```
 /**
 * Refer:https://community.smartbear.com/t5/SoapUI-NG/Re-Groovy-for-assertion-not-contain-and-json-path/m-p/145921#M33172
 **/
@@ -20,3 +21,4 @@ def json = '''
 }'''
 def parsedJson = new groovy.json.JsonSlurper().parseText(json)
 log.info parsedJson.quote.id
+```
